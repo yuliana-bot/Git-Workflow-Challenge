@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 hola como estas?
 que bien 
+=======
+holaaa muy bien 
+como te ha ido?
+>>>>>>> prueba2
